@@ -1,0 +1,34 @@
+{
+ "clean": {
+  "fold": 1,
+  "subj": 56,
+  "cover": "cover1",
+  "frame": 22,
+  "mgraf": 3.6501505006807053,
+  "jf": 3.6501505006807053
+ },
+ "depth_stale": {
+  "fold": 2,
+  "subj": 19,
+  "cover": "cover1",
+  "frame": 25,
+  "mgraf": 4.257539824820441,
+  "jf": 18.39791559017335
+ },
+ "rgb_stale": {
+  "fold": 1,
+  "subj": 44,
+  "cover": "cover1",
+  "frame": 16,
+  "mgraf": 3.80492584074765,
+  "jf": 6.344403929190602
+ },
+ "depth+thermal_stale": {
+  "fold": 2,
+  "subj": 58,
+  "cover": "cover1",
+  "frame": 28,
+  "mgraf": 30.10309279154835,
+  "jf": 23.391700004786774
+ }
+}

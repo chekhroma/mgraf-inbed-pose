@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "MGRAF: multi-granularity reliability-aware fusion for in-bed pose estimation"
+type: software
+authors:
+  - family-names: Chekhmestruk
+    given-names: Roman
+    orcid: "https://orcid.org/0000-0002-5362-8796"
+    affiliation: "Vinnytsia National Technical University"
+version: 1.0.0
+license: MIT
+keywords:
+  - multimodal fusion
+  - human pose estimation
+  - sensor reliability
+  - in-bed monitoring
